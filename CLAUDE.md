@@ -37,7 +37,6 @@ Las reseñas nuevas se guardan en `localStorage` (clave `resenas`): solo se ven 
 
 ## Pendiente
 
-- Sumar a los datos las reseñas que el usuario cargó probando, si todavía no están.
 - Propuesto, sin respuesta: en "¿Dónde?", mostrar la sugerencia como lista pegada al campo, porque hoy parece otro campo.
 - Ranking: un plato nuevo con una sola reseña de 5 estrellas queda primero.
 - Más adelante: base de datos compartida (se habló de Supabase), publicar la página, datos reales, login y menú.
