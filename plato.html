@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffb700">
+  <title>Platos y tragos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://use.typekit.net/ovq6gcz.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="device">
+    <header class="navbar">
+      <button class="navbar__button" type="button" aria-label="Abrir menú">
+        <img src="assets/img/menu.svg" alt="">
+      </button>
+      <form class="search search--fixed" role="search" action="index.html">
+        <input class="search__input" type="search" name="q" aria-label="Buscar un plato o trago"
+               placeholder="Busca un plato o trago." autocomplete="off" enterkeyhint="search">
+      </form>
+    </header>
+
+    <main class="screen">
+      <h1 class="dish__name"></h1>
+      <div class="dish__photo"></div>
+
+      <section class="panel" aria-label="Reseñas">
+        <ul class="reviews"></ul>
+        <p class="empty" role="status"></p>
+      </section>
+    </main>
+
+    <a class="add" href="agregar.html" aria-label="Agregar un plato o trago">
+      <span class="add__icon" aria-hidden="true">+</span>
+    </a>
+  </div>
+
+  <script src="comun.js"></script>
+  <script src="plato.js"></script>
+</body>
+</html>

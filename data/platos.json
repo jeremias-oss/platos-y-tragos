@@ -1,0 +1,90 @@
+{
+  "ciudad": "General Roca",
+  "platos": [
+    {
+      "id": 1,
+      "tipo": "plato",
+      "plato": "Sandwich de milanesa",
+      "foto": "assets/img/platos/sandwich-de-milanesa.jpg",
+      "lugar": { "nombre": "Adobe", "direccion": "San Martín 1234", "telefono": "2984 000001", "menu": "https://example.com/adobe/menu" },
+      "review": { "puntaje": 4.9, "cantidad": 261, "comentarios": [
+          { "autor": "Carlos Sánchez", "puntaje": 5, "foto": "assets/img/platos/sandwich-de-milanesa.jpg", "texto": "Enorme, crocante y con el pan recién hecho. Lo pedimos para compartir y sobró." },
+          { "autor": "Lucía Prueba", "puntaje": 5, "foto": "assets/img/platos/sandwich-de-milanesa.jpg", "texto": "El mejor de la ciudad. La milanesa es finita y sale bien caliente." },
+          { "autor": "Martín Ejemplo", "puntaje": 4, "foto": "assets/img/platos/sandwich-de-milanesa.jpg", "texto": "Muy rico y abundante. Tardó un poco en salir, pero valió la pena." },
+          { "autor": "Sofía Demo", "puntaje": 3, "foto": "assets/img/platos/sandwich-de-milanesa.jpg", "texto": "La milanesa bien, aunque le faltaba un poco de condimento." }
+        ] }
+    },
+    {
+      "id": 2,
+      "tipo": "trago",
+      "plato": "Negroni",
+      "foto": "assets/img/platos/negroni.jpg",
+      "lugar": { "nombre": "Bar Ejemplo", "direccion": "Tucumán 450", "telefono": "2984 000002", "menu": "https://example.com/bar-ejemplo/menu" },
+      "review": { "puntaje": 4.8, "cantidad": 198, "comentarios": [{ "autor": "Usuario 2", "puntaje": 5, "texto": "Bien balanceado y con un hielo impecable." }] }
+    },
+    {
+      "id": 3,
+      "tipo": "plato",
+      "plato": "Pizza napolitana",
+      "foto": "assets/img/platos/pizza-napolitana.jpg",
+      "lugar": { "nombre": "La Masa", "direccion": "Av. Roca 820", "telefono": "2984 000003", "menu": "https://example.com/la-masa/menu" },
+      "review": { "puntaje": 4.7, "cantidad": 342, "comentarios": [{ "autor": "Usuario 3", "puntaje": 5, "texto": "La masa es lo mejor, liviana y bien aireada." }] }
+    },
+    {
+      "id": 4,
+      "tipo": "plato",
+      "plato": "Hamburguesa completa",
+      "foto": "assets/img/platos/hamburguesa-completa.jpg",
+      "lugar": { "nombre": "Parrilla 25", "direccion": "25 de Mayo 610", "telefono": "2984 000004", "menu": "https://example.com/parrilla-25/menu" },
+      "review": { "puntaje": 4.6, "cantidad": 287, "comentarios": [{ "autor": "Usuario 4", "puntaje": 4, "texto": "Muy jugosa. Las papas podrían mejorar." }] }
+    },
+    {
+      "id": 5,
+      "tipo": "trago",
+      "plato": "Gin tonic de pera",
+      "foto": "assets/img/platos/gin-tonic-de-pera.jpg",
+      "lugar": { "nombre": "El Galpón", "direccion": "Mitre 975", "telefono": "2984 000005", "menu": "https://example.com/el-galpon/menu" },
+      "review": { "puntaje": 4.5, "cantidad": 154, "comentarios": [{ "autor": "Usuario 5", "puntaje": 5, "texto": "Fresco y nada empalagoso." }] }
+    },
+    {
+      "id": 6,
+      "tipo": "plato",
+      "plato": "Empanadas de carne",
+      "foto": "assets/img/platos/empanadas-de-carne.jpg",
+      "lugar": { "nombre": "Doña Prueba", "direccion": "España 1340", "telefono": "2984 000006", "menu": "https://example.com/dona-prueba/menu" },
+      "review": { "puntaje": 4.4, "cantidad": 223, "comentarios": [{ "autor": "Usuario 6", "puntaje": 4, "texto": "Cortadas a cuchillo y con buen jugo." }] }
+    },
+    {
+      "id": 7,
+      "tipo": "plato",
+      "plato": "Ñoquis con salsa",
+      "foto": "assets/img/platos/noquis-con-salsa.jpg",
+      "lugar": { "nombre": "Cantina Demo", "direccion": "Belgrano 288", "telefono": "2984 000007", "menu": "https://example.com/cantina-demo/menu" },
+      "review": { "puntaje": 4.2, "cantidad": 119, "comentarios": [{ "autor": "Usuario 7", "puntaje": 4, "texto": "Caseros y porción abundante." }] }
+    },
+    {
+      "id": 8,
+      "tipo": "trago",
+      "plato": "Fernet con cola",
+      "foto": "assets/img/platos/fernet-con-cola.jpg",
+      "lugar": { "nombre": "Bar Ejemplo", "direccion": "Tucumán 450", "telefono": "2984 000002", "menu": "https://example.com/bar-ejemplo/menu" },
+      "review": { "puntaje": 4, "cantidad": 175, "comentarios": [{ "autor": "Usuario 8", "puntaje": 4, "texto": "Buena medida y bien frío." }] }
+    },
+    {
+      "id": 9,
+      "tipo": "plato",
+      "plato": "Lasaña",
+      "foto": "assets/img/platos/lasana.jpg",
+      "lugar": { "nombre": "Cantina Demo", "direccion": "Belgrano 288", "telefono": "2984 000007", "menu": "https://example.com/cantina-demo/menu" },
+      "review": { "puntaje": 3.9, "cantidad": 96, "comentarios": [{ "autor": "Usuario 9", "puntaje": 4, "texto": "Bien gratinada y con mucha salsa." }] }
+    },
+    {
+      "id": 10,
+      "tipo": "trago",
+      "plato": "Spritz",
+      "foto": "assets/img/platos/spritz.jpg",
+      "lugar": { "nombre": "El Galpón", "direccion": "Mitre 975", "telefono": "2984 000005", "menu": "https://example.com/el-galpon/menu" },
+      "review": { "puntaje": 3.8, "cantidad": 88, "comentarios": [{ "autor": "Usuario 10", "puntaje": 4, "texto": "Ideal para la tarde, aunque un poco dulce." }] }
+    }
+  ]
+}

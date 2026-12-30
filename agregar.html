@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffb700">
+  <title>Agregar | Platos y tragos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://use.typekit.net/ovq6gcz.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="device">
+    <header class="navbar">
+      <button class="navbar__button" type="button" aria-label="Abrir menú">
+        <img src="assets/img/menu.svg" alt="">
+      </button>
+    </header>
+
+    <main class="screen">
+      <form class="step" data-step="plato" aria-label="Qué comiste o tomaste" tabindex="-1" novalidate>
+        <label class="upload">
+          <input class="upload__input" type="file" accept="image/*" aria-label="Agregar foto (opcional)">
+          <span class="upload__text">Agregar foto</span>
+          <img class="upload__preview" alt="Tu foto" hidden>
+          <span class="upload__edit" hidden><img src="assets/img/edit.svg" alt=""></span>
+        </label>
+        <div>
+          <input class="field" name="plato" type="text" maxlength="60" autocomplete="off" enterkeyhint="next"
+                 aria-label="¿Qué comiste o tomaste?" placeholder="¿Qué comiste o tomaste?">
+          <ul class="suggestions" aria-label="Platos que ya están"></ul>
+        </div>
+        <p class="step__error" role="alert"></p>
+        <div class="step__actions"><button class="button" type="submit">Continuar</button></div>
+      </form>
+
+      <form class="step" data-step="lugar" aria-label="Dónde" tabindex="-1" novalidate hidden>
+        <h1 class="step__title">¿Dónde?</h1>
+        <div>
+          <input class="field" name="lugar" type="text" maxlength="60" autocomplete="off" enterkeyhint="next"
+                 aria-label="Nombre del lugar" placeholder="Nombre del lugar">
+          <ul class="suggestions" aria-label="Lugares que ya están"></ul>
+        </div>
+        <p class="step__error" role="alert"></p>
+        <div class="step__actions">
+          <button class="button button--light" type="button" data-back>Volver</button>
+          <button class="button" type="submit">Continuar</button>
+        </div>
+      </form>
+
+      <form class="step" data-step="calificar" aria-label="Calificar" tabindex="-1" novalidate hidden>
+        <div>
+          <h1 class="step__title" data-dish></h1>
+          <p class="step__place" data-place></p>
+        </div>
+        <fieldset class="rate">
+          <legend class="rate__label">Calificación:</legend>
+          <div class="rate__stars"></div>
+        </fieldset>
+        <textarea class="field field--long" name="texto" maxlength="500"
+                  aria-label="Reseña (opcional)" placeholder="Escribí una reseña. Si querés."></textarea>
+        <p class="step__error" role="alert"></p>
+        <div class="step__actions">
+          <button class="button button--light" type="button" data-back>Volver</button>
+          <button class="button" type="submit">Publicar</button>
+        </div>
+      </form>
+
+      <section class="step step--done" data-step="gracias" aria-label="Reseña publicada" tabindex="-1" hidden>
+        <p class="step__thanks">¡Gracias por calificar!</p>
+        <div>
+          <h1 class="step__title" data-dish></h1>
+          <p class="step__place" data-place></p>
+        </div>
+        <div class="rate__stars" data-result role="img"></div>
+        <div class="step__actions step__actions--column">
+          <a class="button" data-link>Ver publicación</a>
+          <button class="button button--light" type="button" data-edit>Editar</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="comun.js"></script>
+  <script src="agregar.js"></script>
+</body>
+</html>
